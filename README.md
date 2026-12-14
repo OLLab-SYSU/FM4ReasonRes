@@ -41,7 +41,7 @@
 - Towards a mechanistic understanding of large reasoning models: A survey of training, inference, and failures, 2026.
 
 #### LLM+Graph Foundation Models/Konwledge Graph for Reasoning (Neural-Symbolic Reasoning)
-- Neuro-Symbolic Learning in the Era of Large Language Models, [NeurIPS 2026 Tutorial](https://nesy-tutorial.github.io), [GitHub](https://github.com/LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy), [Homepage](https://www.lamda.nju.edu.cn/guolz/)
+- Neuro-Symbolic Learning in the Era of Large Language Models, [NeurIPS 2026 Tutorial, Neuro-Symbolic Agent](https://nesy-tutorial.github.io), [GitHub](https://github.com/LAMDA-NeSy/Awesome-LLM-Reasoning-with-NeSy), [Homepage](https://www.lamda.nju.edu.cn/guolz/)
 
 - Neuro-Symbolic Reasoning with Large Language Models and Knowledge Graphs, [ICDM 2026 Tutorial](https://mp.weixin.qq.com/s/EVhheEPYbUCPWDUDXFeFYg), [KGFM](https://sunzequn.github.io/articles/icdm2026.pdf), [Homepage](https://sunzequn.github.io/)
 
